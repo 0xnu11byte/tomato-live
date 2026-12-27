@@ -2,9 +2,17 @@
 
 **Order dispatch and real-time delivery tracking for a single-city food delivery service**
 
-[![Open Swagger UI](https://img.shields.io/badge/Explore-Swagger_UI-0D9488?logo=swagger&logoColor=white)](https://tomato-live-api-accio-ten.vercel.app/docs)
-[![View OpenAPI schema](https://img.shields.io/badge/OpenAPI-View_JSON-2563EB?logo=openapiinitiative&logoColor=white)](https://tomato-live-api-accio-ten.vercel.app/openapi.json)
-[![Check service health](https://img.shields.io/badge/Check-Service_Health-16A34A?logo=statuspage&logoColor=white)](https://tomato-live-api-accio-ten.vercel.app/health)
+<p align="left">
+  <a href="https://tomato-live-api-accio-ten.vercel.app/docs">
+    <img src="https://img.shields.io/badge/Swagger_UI-Explore_API-009688?logo=swagger&logoColor=white" alt="Swagger UI">
+  </a>
+  <a href="https://tomato-live-api-accio-ten.vercel.app/openapi.json">
+    <img src="https://img.shields.io/badge/OpenAPI-View_JSON-2563EB?logo=openapiinitiative&logoColor=white" alt="OpenAPI">
+  </a>
+  <a href="https://tomato-live-api-accio-ten.vercel.app/health">
+    <img src="https://img.shields.io/badge/Service-Health_Check-16A34A?logo=statuspage&logoColor=white" alt="Health Check">
+  </a>
+</p>
 
 **API base URL** · [https://tomato-live-api-accio-ten.vercel.app](https://tomato-live-api-accio-ten.vercel.app)
 
