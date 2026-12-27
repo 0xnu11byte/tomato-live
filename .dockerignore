@@ -1,0 +1,6 @@
+*
+!tomato/
+!tomato/*.py
+!requirements.txt
+!entrypoint.py
+**/__pycache__
