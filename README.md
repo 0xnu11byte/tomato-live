@@ -2,9 +2,9 @@
 
 **Order dispatch and real-time delivery tracking for a single-city food delivery service**
 
-[![Open Swagger UI](https://img.shields.io/badge/Swagger_UI-Explore_API-087F5B?style=for-the-badge&logo=swagger&logoColor=white)](https://tomato-live-api-accio-ten.vercel.app/docs)
-[![View OpenAPI schema](https://img.shields.io/badge/OpenAPI-View_JSON-2455A4?style=for-the-badge)](https://tomato-live-api-accio-ten.vercel.app/openapi.json)
-[![Check service health](https://img.shields.io/badge/Service-Check_health-333942?style=for-the-badge)](https://tomato-live-api-accio-ten.vercel.app/health)
+[![Open Swagger UI](https://img.shields.io/badge/Explore-Swagger_UI-0D9488?logo=swagger&logoColor=white)](https://tomato-live-api-accio-ten.vercel.app/docs)
+[![View OpenAPI schema](https://img.shields.io/badge/OpenAPI-View_JSON-2563EB?logo=openapiinitiative&logoColor=white)](https://tomato-live-api-accio-ten.vercel.app/openapi.json)
+[![Check service health](https://img.shields.io/badge/Check-Service_Health-16A34A?logo=statuspage&logoColor=white)](https://tomato-live-api-accio-ten.vercel.app/health)
 
 **API base URL** · [https://tomato-live-api-accio-ten.vercel.app](https://tomato-live-api-accio-ten.vercel.app)
 
