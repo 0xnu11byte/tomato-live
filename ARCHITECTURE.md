@@ -1,6 +1,10 @@
 # Tomato Live architecture
 
-[Project overview](README.md) · [API documentation](https://tomato-live-api-accio-ten.vercel.app/docs) · [Deployment guide](DEPLOY.md)
+[![Open Swagger UI](https://img.shields.io/badge/Swagger_UI-Explore_API-087F5B?style=for-the-badge&logo=swagger&logoColor=white)](https://tomato-live-api-accio-ten.vercel.app/docs)
+[![View OpenAPI schema](https://img.shields.io/badge/OpenAPI-View_JSON-2455A4?style=for-the-badge)](https://tomato-live-api-accio-ten.vercel.app/openapi.json)
+[![Check service health](https://img.shields.io/badge/Service-Check_health-333942?style=for-the-badge)](https://tomato-live-api-accio-ten.vercel.app/health)
+
+[Project overview](README.md) · [Deployment guide](DEPLOY.md)
 
 Tomato Live coordinates restaurant preparation, payment, rider assignment and customer tracking for one city. Its central design decision is to keep orders, dispatch jobs and rider reservations in the same SQLite database. A single transaction can make an order ready and schedule its dispatch, so a crash between those operations cannot leave a committed ready order without a job.
 
