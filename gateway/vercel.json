@@ -1,10 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    {"source": "/api/:path*", "destination": "https://tomato-origin.example.com/api/:path*"},
-    {"source": "/docs", "destination": "https://tomato-origin.example.com/docs"},
-    {"source": "/openapi.json", "destination": "https://tomato-origin.example.com/openapi.json"},
-    {"source": "/health", "destination": "https://tomato-origin.example.com/health"}
+    {"source": "/api/:path*", "destination": "https://tomato-live-k5sk.onrender.com/api/:path*"},
+    {"source": "/docs", "destination": "https://tomato-live-k5sk.onrender.com/docs"},
+    {"source": "/openapi.json", "destination": "https://tomato-live-k5sk.onrender.com/openapi.json"},
+    {"source": "/health", "destination": "https://tomato-live-k5sk.onrender.com/health"}
   ],
   "redirects": [
     {"source": "/", "destination": "/docs", "permanent": false}
